@@ -15,12 +15,14 @@ My background in bug bounty hunting means I think about security from the start.
 
 ## Tech stack
 
-**Languages:** PHP, TypeScript, JavaScript, Python, Bash
-**Backend:** Laravel, Node.js, NestJS, Express.js
-**Frontend:** React, Next.js, Livewire, Tailwind CSS, Bootstrap
-**AI:** LLM APIs, RAG, AI Agents, LangChain
-**Data:** PostgreSQL, MySQL, MongoDB, Redis
-**DevOps:** Docker, GitHub Actions, AWS, VPS
+| Area | Technologies |
+| --- | --- |
+| **Languages** | PHP, TypeScript, JavaScript, Python, Bash |
+| **Backend** | Laravel, Node.js, NestJS, Express.js |
+| **Frontend** | React, Next.js, Livewire, Tailwind CSS, Bootstrap |
+| **AI** | LLM APIs, RAG, AI Agents, LangChain |
+| **Data** | PostgreSQL, MySQL, MongoDB, Redis |
+| **DevOps** | Docker, GitHub Actions, AWS, VPS |
 
 ## Connect with me
 
